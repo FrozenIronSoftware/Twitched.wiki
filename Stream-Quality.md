@@ -1,7 +1,7 @@
 The following are the max resolutions and and bitrates used by Twitched
  depending on the Roku model.
 
-# 720p 30/60 FPS
+# 720p 30 FPS
 
 Older models that support 720p30 and possibly 720p60
 
@@ -15,6 +15,8 @@ Older models that support 720p30 and possibly 720p60
 
 Max Resolution: 720
 
+Max Frame Rate: 30
+
 Max Bitrate: 4 mbps
 
 # Liberty 5000X - Roku TV
@@ -26,7 +28,9 @@ The Liberty 5000X does not support 60 FPS streams of any bitrate or quality
 
 ## Quality
 
-Max Resolution: 1080 
+Max Resolution: 1080
+
+Max Frame Rate: 30
 
 Max Bitrate: 7 mbps
 
@@ -45,11 +49,13 @@ Mid-tier devices that support 1080p60, but struggle if the bitrate goes beyond
 
 ## Quality
 
-Max Resolution: 1080 
+Max Resolution: 1080
+
+Max Framerate: 60
 
 Max Bitrate: 7 mbps
 
-# 1080 30 FPS - 720 60 FPS
+# 1080 30 FPS
 
 Older models that support 1080p30 and 720p60.
 
@@ -66,7 +72,9 @@ Older models that support 1080p30 and 720p60.
 
 ## Quality
 
-Max Resolution: 1080 at 30 FPS and 720 at 60 FPS
+Max Resolution: 1080
+
+Max Framerate: 30
 
 Max Bitrate: 7 mbps
 
@@ -87,12 +95,14 @@ Models that support the max 1080p60 streams.
 
 Max Resolution: 2160 (1080)
 
+Max Framerate: 60
+
 Max Bitrate: 20 mbps (This number could be higher, but no stream will reach
  this until 4K is supported by Twitch.)
 
 # Legacy - SD 30 FPS
 
-Not offically supportedbitrate
+Not offically supported
 
 These devices are limited to the lowest common resolution between them.
 
@@ -109,5 +119,7 @@ These devices are limited to the lowest common resolution between them.
 ## Quality
 
 Max Resolution: 480
+
+Max Framerate: 30
 
 Max Bitrate: 2 mbps
