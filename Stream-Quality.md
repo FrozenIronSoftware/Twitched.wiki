@@ -1,6 +1,8 @@
 The following are the max resolutions and and bitrates used by Twitched
  depending on the Roku model.
 
+[Here](https://sdkdocs.roku.com/display/sdkdoc/The+Roku+Channel+Developer+Program#TheRokuChannelDeveloperProgram-CurrentModels) is a list of Roku Models.
+
 # 720p 30 FPS
 
 Older models that support 720p30 and possibly 720p60
