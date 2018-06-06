@@ -21,28 +21,12 @@ Max Frame Rate: 30
 
 Max Bitrate: 4 mbps
 
-# Liberty 5000X - Roku TV
-
-Special case
-
-The Liberty 5000X does not support 60 FPS streams of any bitrate or quality
- from Twitch.
-
-## Quality
-
-Max Resolution: 1080
-
-Max Frame Rate: 30
-
-Max Bitrate: 7 mbps
-
 # 1080 60 FPS
 
 Mid-tier devices that support 1080p60, but struggle if the bitrate goes beyond
  8 mbps.
 
 - 8000X - Midland - Roku TV
-- 3800X - Amarillo - Roku Streaming Stick
 - 3910X - Gilbert - Roku Express Plus
 - 3900X - Gilbert - Roku Express
 - 3710X - Littlefield - Roku Express Plus
@@ -71,6 +55,11 @@ Older models that support 1080p30 and 720p60.
 - 3420X - Jackson - Roku Streaming Stick
 - 3100X - Giga - Roku 2 XS
 - 3050X - Giga - Roku 2 XD
+
+Special cases that support 60 FPS, but not the 60 FPS format from Twitch:
+
+- 5000X - Liberty - Roku TV
+- 3800X - Amarillo - Roku Streaming Stick
 
 ## Quality
 
