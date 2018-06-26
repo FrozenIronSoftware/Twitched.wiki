@@ -31,7 +31,6 @@ Mid-tier devices that support 1080p60, but struggle if the bitrate goes beyond
 - 3900X - Gilbert - Roku Express
 - 3710X - Littlefield - Roku Express Plus
 - 3700X - Littlefield - Roku Express
-- 3600X - Briscoe - Roku Streaming Stick
 
 ## Quality
 
@@ -60,6 +59,7 @@ Special cases that support 60 FPS, but not the 60 FPS format from Twitch:
 
 - 5000X - Liberty - Roku TV
 - 3800X - Amarillo - Roku Streaming Stick
+- 3600X - Briscoe - Roku Streaming Stick
 
 ## Quality
 
