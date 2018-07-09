@@ -4,7 +4,7 @@ Twitched utilizes Roku's [Deep Linking](https://sdkdocs.roku.com/display/sdkdoc/
 
 # Twitched Deep Link Parameters
 
-Twitched offers two content links, live streams and videos on demand. Any invalid deep link parameters will be ignored and the channel will launch normall. This will also be the cast if the specified stream is offline or the video ID is not valid.
+Twitched offers two content links, live streams, and videos on demand. Any invalid deep link parameters will be ignored and the channel will launch normally. This will also be the case if the specified stream is offline or the video ID is not valid.
 
 ## Live Stream
 
@@ -16,7 +16,7 @@ Live streams can be launched with the streamer name or ID directly in the conten
 
 Example: `?contentId=twitch_stream_yogscast&mediaType=live`
 
-Alternativly, the streamer name or ID can be passed as another query paramerter. Only the user name parameter or id parameter should be passed. Passed both paramets wil result in undefined behavior.
+Alternativly, the streamer name or ID can be passed as another query paramerter. Only the user name parameter or id parameter should be passed. Passing both parameters will result in undefined behavior.
 
 | contentID | mediaType | twitch_user_name | twitch_user_id |
 |-|-|-|-|
