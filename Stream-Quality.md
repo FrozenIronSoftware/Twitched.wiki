@@ -1,3 +1,7 @@
+**This page is not longer updated. See [here](https://www.twitched.org/info/streamquality) for live Twitched stream qualities.**
+
+---
+
 The following are the max resolutions and and bitrates used by Twitched
  depending on the Roku model.
 
